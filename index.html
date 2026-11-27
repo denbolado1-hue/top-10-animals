@@ -1,0 +1,134 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Top 10 Biggest Land Animals</title>
+<style>
+  body { font-family: Arial; background: #f0f0f0; margin: 0; padding: 20px; }
+  .header { position: sticky; top: 0; background: #27ae60; padding: 20px; text-align: center; z-index: 100; }
+  h1 { color: white; margin: 0 0 15px 0; }
+  #searchBox { width: 80%; max-width: 500px; padding: 12px; font-size: 16px; border-radius: 25px; border: none; }
+  .animal { background: white; margin: 20px auto; padding: 20px; border-radius: 10px; max-width: 800px; }
+  .animal img { width: 100%; height: 400px; object-fit: cover; }
+  .rank { background: orange; color: white; padding: 5px 15px; border-radius: 20px; font-weight: bold; }
+  .details { background: #f8f8f8; padding: 10px; margin: 10px 0; }
+  .fact { background: #e8f8f5; padding: 10px; border-left: 4px solid #27ae60; }
+  .location { background: #d6eaf8; padding: 10px; border-left: 4px solid #3498db; margin-top: 10px; }
+</style>
+<script>
+function searchAnimal() {
+  var input = document.getElementById('searchBox');
+  var filter = input.value.toUpperCase();
+  var animals = document.getElementsByClassName('animal');
+  for (var i = 0; i < animals.length; i++) {
+    var h2 = animals[i].getElementsByTagName('h2')[0];
+    if (h2.innerHTML.toUpperCase().indexOf(filter) > -1) {
+      animals[i].style.display = "";
+    } else {
+      animals[i].style.display = "none";
+    }
+  }
+}
+</script>
+</head>
+<body>
+
+<div class="header">
+  <h1>Top 10 Biggest Land Animals in the World</h1>
+  <input type="text" id="searchBox" placeholder="Search animal name..." onkeyup="searchAnimal()">
+</div>
+
+<div id="animalList">
+
+<div class="animal">
+  <span class="rank">RANK #1</span>
+  <h2>African Bush Elephant</h2>
+  <img src="1.jpg">
+  <div class="details"><b>Weight:</b> 6,000 - 7,000 kg<br><b>Size:</b> 3 - 4 meters tall<br><b>Habitat:</b> African Savanna and Forests</div>
+  <div class="fact"><b>Fun Fact:</b> The largest land animal on Earth. Their trunk has over 40,000 muscles.</div>
+  <div class="location"><b>Where Found:</b> Kenya, Tanzania, Botswana, South Africa</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #2</span>
+  <h2>Asian Elephant</h2>
+  <img src="2.jpg">
+  <div class="details"><b>Weight:</b> 3,000 - 5,000 kg<br><b>Size:</b> 2.5 - 3.5 meters tall<br><b>Habitat:</b> Tropical Forests and Grasslands</div>
+  <div class="fact"><b>Fun Fact:</b> They have smaller ears than African elephants. Known for intelligence.</div>
+  <div class="location"><b>Where Found:</b> India, Sri Lanka, Thailand, Indonesia</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #3</span>
+  <h2>White Rhinoceros</h2>
+  <img src="3.jpg">
+  <div class="details"><b>Weight:</b> 2,300 - 3,600 kg<br><b>Size:</b> 3.7 - 4.2 meters long<br><b>Habitat:</b> Grasslands and Savanna</div>
+  <div class="fact"><b>Fun Fact:</b> Despite the name 'white', they are actually gray.</div>
+  <div class="location"><b>Where Found:</b> South Africa, Namibia, Zimbabwe, Kenya</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #4</span>
+  <h2>Hippopotamus</h2>
+  <img src="4.jpg">
+  <div class="details"><b>Weight:</b> 1,500 - 3,200 kg<br><b>Size:</b> 3.5 - 5 meters long<br><b>Habitat:</b> Rivers and Lakes</div>
+  <div class="fact"><b>Fun Fact:</b> One of the most dangerous animals in Africa.</div>
+  <div class="location"><b>Where Found:</b> Zambia, Tanzania, Uganda, Congo</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #5</span>
+  <h2>Giraffe</h2>
+  <img src="5.jpg">
+  <div class="details"><b>Weight:</b> 800 - 1,930 kg<br><b>Size:</b> 4.8 - 5.8 meters tall<br><b>Habitat:</b> African Savanna</div>
+  <div class="fact"><b>Fun Fact:</b> The tallest animal in the world.</div>
+  <div class="location"><b>Where Found:</b> Kenya, Tanzania, South Africa, Namibia</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #6</span>
+  <h2>Gaur</h2>
+  <img src="6.jpg">
+  <div class="details"><b>Weight:</b> 700 - 1,500 kg<br><b>Size:</b> 1.7 - 2.2 meters tall<br><b>Habitat:</b> Forests of South and Southeast Asia</div>
+  <div class="fact"><b>Fun Fact:</b> The largest wild cattle species.</div>
+  <div class="location"><b>Where Found:</b> India, Thailand, Malaysia, Vietnam</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #7</span>
+  <h2>American Bison</h2>
+  <img src="7.jpg">
+  <div class="details"><b>Weight:</b> 700 - 1,270 kg<br><b>Size:</b> 1.8 - 2 meters tall<br><b>Habitat:</b> Grasslands and Prairies</div>
+  <div class="fact"><b>Fun Fact:</b> The national mammal of the USA.</div>
+  <div class="location"><b>Where Found:</b> USA and Canada. Yellowstone National Park</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #8</span>
+  <h2>Polar Bear</h2>
+  <img src="8.jpg">
+  <div class="details"><b>Weight:</b> 350 - 700 kg<br><b>Size:</b> 2.4 - 3 meters long<br><b>Habitat:</b> Arctic Sea Ice</div>
+  <div class="fact"><b>Fun Fact:</b> The largest bear species.</div>
+  <div class="location"><b>Where Found:</b> Alaska, Canada, Russia, Greenland, Norway</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #9</span>
+  <h2>Kodiak Bear</h2>
+  <img src="9.jpg">
+  <div class="details"><b>Weight:</b> 300 - 780 kg<br><b>Size:</b> 1.5 meters tall at shoulder<br><b>Habitat:</b> Coastal Forests of Alaska</div>
+  <div class="fact"><b>Fun Fact:</b> Can reach up to 3 meters tall when standing.</div>
+  <div class="location"><b>Where Found:</b> Kodiak Archipelago in Alaska</div>
+</div>
+
+<div class="animal">
+  <span class="rank">RANK #10</span>
+  <h2>Ostrich</h2>
+  <img src="10.jpg">
+  <div class="details"><b>Weight:</b> 90 - 156 kg<br><b>Size:</b> 2.1 - 2.8 meters tall<br><b>Habitat:</b> African Savanna and Desert</div>
+  <div class="fact"><b>Fun Fact:</b> The largest bird. Can run 70km/h.</div>
+  <div class="location"><b>Where Found:</b> Kenya, Tanzania, South Africa, Namibia</div>
+</div>
+
+</div>
+</body>
+</html>
